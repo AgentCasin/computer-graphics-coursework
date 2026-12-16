@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 11</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            color: #333;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        }
+        .examples {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .example-card {
+            padding: 15px;
+            text-align: center;
+            text-decoration: none;
+            color: #333;
+            border-radius: 5px;
+            transition: background-color 0.2s;
+            cursor: pointer;
+        }
+        .example-card:hover {
+            background-color: #f0f0f0;
+        }
+        .example-card:first-child {
+            background-color: #e6f7ff;
+        }
+        .example-card:nth-child(2) {
+            background-color: #fff2e6;
+        }
+        .example-card:last-child {
+            background-color: #e6ffe6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Lab 11</h1>
+        <p>Choose an example to explore:</p>
+
+        <div class="examples">
+            <a href="textures/" class="example-card">
+                <h3>Textures</h3>
+                <p>Browse texture assets</p>
+            </a>
+
+            <a href="bumpmaps/" class="example-card">
+                <h3>Bump Maps</h3>
+                <p>Explore bump mapping techniques</p>
+            </a>
+
+            <a href="uvmapping/" class="example-card">
+                <h3>UV Mapping</h3>
+                <p>Learn about UV mapping</p>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
